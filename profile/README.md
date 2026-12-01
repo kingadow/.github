@@ -9,6 +9,6 @@ I build retention systems for e-commerce brands with Claude: strategy first, the
 
 **[Get my Figma Email Design Kit](https://kingadow.com/?utm_source=github&utm_medium=profile&utm_campaign=org#lead-magnet-form).** Sign up and I'll email you the kit and how to get its editable Figma file.
 
-**Run a brand on Klaviyo?** I'll audit your Figma file and Klaviyo templates on a free 30-minute call and tell you what to fix first. [Book the audit](https://calendly.com/kingadow/figma-klaviyo-template-audit).
+**Run a brand on Klaviyo?** I'll audit your Figma file and Klaviyo templates on a free 30-minute call and tell you what to fix first. [Book the audit](https://kingadow.com/call).
 
 [Case studies](https://kingadow.com/case-studies) · [kinga@kingadow.com](mailto:kinga@kingadow.com) · [LinkedIn](https://www.linkedin.com/in/kingadow)
